@@ -1,0 +1,9 @@
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\Admin\source\repos\MantenimientoProductos\CapaDatos\obj\Debug\CapaDatos.pdb
